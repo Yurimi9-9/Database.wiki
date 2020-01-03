@@ -1,5 +1,5 @@
 Welcome to the Database wiki!
-***
+
 # Database
 
 데이터베이스에 대해 공부하며 정리한 내용입니다.  
