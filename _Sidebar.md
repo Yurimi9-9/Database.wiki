@@ -25,7 +25,7 @@
     - [Entity, Relationship, Attribute](https://github.com/Yurimi9-9/Database/wiki/Entity,-Relationship,-Attribute)
     - [E-R Diagram, Weak Entity Set](https://github.com/Yurimi9-9/Database/wiki/E-R-Diagram,-Weak-Entity-Set)
     - [Reduction to Relational Schemas](https://github.com/Yurimi9-9/Database/wiki/Reduction-to-Relational-Schemas)
-    - [Extended E-R Model(https://github.com/Yurimi9-9/Database/wiki/Extended-E-R-Model)
+    - [Extended E-R Model](https://github.com/Yurimi9-9/Database/wiki/Extended-E-R-Model)
 7. [Normalization](https://github.com/Yurimi9-9/Database/wiki/Normalization)
     - [Normalization(Anomaly, Functional Dependency)](https://github.com/Yurimi9-9/Database/wiki/Normalization-(Anomaly,-Fuctional-Dependency))
     - [Normalization(Normal Form)](https://github.com/Yurimi9-9/Database/wiki/Normalization-(Normal-Form))
